@@ -1,0 +1,188 @@
+/* === NAVIGATION STYLE === */
+.nav-link {
+  position: relative;
+  color: #000;
+  transition: color 0.3s ease;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  display: block;
+  right: 0;
+  background: green;
+  transition: width 0.3s ease;
+  -webkit-transition: width 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #000;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+  left: 0;
+}
+
+/* === TYPOGRAPHY === */
+body {
+  font-family: "Montserrat", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.hind {
+  font-family: "Hind", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.montserrat {
+  font-family: "Montserrat", sans-serif;
+}
+
+h1 {
+  font-weight: 700;
+}
+
+h3 {
+  font-weight: 500;
+}
+
+p,
+.card-text,
+section p,
+section li {
+  font-weight: 400;
+  color: #333;
+  font-size: 1rem;
+}
+
+small {
+  font-weight: 100;
+}
+
+section h3 {
+  font-size: 1.8rem;
+}
+
+.text-justify,
+.custom-justify {
+  text-align: justify;
+}
+
+section ul {
+  padding-left: 1.5rem;
+}
+
+section {
+  scroll-margin-top: 100px;
+}
+
+/* === CARDS & COMPONENTS === */
+.card,
+.card-img-top {
+  border-radius: 12px;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.card-title {
+  font-weight: 600;
+  font-family: "Montserrat", sans-serif;
+}
+
+/* === IMAGE STYLES === */
+.carousel-item img {
+  border-radius: 8px;
+}
+
+.card-img-top {
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+}
+
+/* === PARTNERSHIP & LOGO GRID === */
+#partnership .border {
+  transition: all 0.3s ease;
+  border-color: #dee2e6 !important;
+}
+
+#partnership .border:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0.75rem 1.5rem rgba(0, 0, 0, 0.06);
+}
+
+/* === UTILITIES === */
+.highlight-green {
+  background-color: #80fa8c72;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.bg-success-opacity-75 {
+  background-color: rgba(25, 135, 84, 0.75);
+  color: #fff;
+}
+
+.section-spaced {
+  padding-top: 60px;
+  padding-bottom: 60px;
+}
+
+/* === PARTNER LOGO STYLE === */
+.partner-logo {
+  max-height: 120px;
+  object-fit: contain;
+  filter: grayscale(20%);
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.partner-logo:hover {
+  transform: scale(1.05);
+  filter: grayscale(0%);
+}
+
+/* === OPTIONAL: AOS smooth transition === */
+[data-aos] {
+  transition-duration: 0.6s;
+}
+
+.export-link {
+  background-color: white;
+  color: #198754;
+  border: 2px solid #198754;
+  font-weight: 500;
+  padding: 12px 24px;
+  transition: all 0.3s ease;
+}
+
+.export-link:hover {
+  background-color: #198754;
+  color: white;
+  transform: translateX(5px);
+}
+
+.team-member {
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.05);
+}
+
+.team-member:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+
+
+
+
+
+
